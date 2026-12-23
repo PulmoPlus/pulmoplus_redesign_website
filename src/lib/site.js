@@ -8,7 +8,7 @@ export const SITE = {
   whatsapp: "971544479123",
   email: "pulmoplus11@gmail.com",
   address: {
-    street: "Port Saeed, Deira",
+    street: "Makateb Building, port saeed, opposite to Dnata behind Nissan showroom, Airport road, Deira",
     city: "Dubai",
     country: "AE",
     countryName: "United Arab Emirates",
